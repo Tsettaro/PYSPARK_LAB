@@ -1,0 +1,4 @@
+*.py
+data/
+__marimo__/
+.venv/
